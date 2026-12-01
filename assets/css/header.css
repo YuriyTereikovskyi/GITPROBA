@@ -4,3 +4,22 @@ header{
     justify-content: space-between;
     align-items: center;
 }
+
+.header-logo{
+    display: flex;
+    align-items: center;
+}
+
+.header-logo-icon{
+    display: block;
+    width: 5rem;
+    height: 5rem;
+}
+
+.header-breand{
+    margin-left: 1rem;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary);
+    
+}
