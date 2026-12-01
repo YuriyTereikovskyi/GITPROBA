@@ -1,3 +1,6 @@
 header{
+    padding: 3re 6 rem;
     display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
